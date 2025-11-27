@@ -1,0 +1,33 @@
+# AI Oral Twin - SDF-Based Dental Monitoring System
+# Python 3.9+ required
+
+# Core Deep Learning
+torch>=2.0.0
+torchvision>=0.15.0
+
+# 3D Geometry & Mesh Processing
+trimesh>=3.23.0
+mesh-to-sdf>=0.1.0
+pyrender>=0.1.45
+pyglet<2  # Required for pyrender compatibility
+
+# Scientific Computing
+numpy>=1.24.0
+scipy>=1.10.0
+
+# Computer Vision
+opencv-python>=4.8.0
+
+# Visualization
+matplotlib>=3.7.0
+tqdm>=4.65.0
+
+# Utilities
+Pillow>=10.0.0
+
+# Optional: For advanced 3D operations
+# open3d>=0.17.0
+# pyvista>=0.40.0
+
+# Optional: For CUDA acceleration (uncomment if using GPU)
+# nvidia-ml-py3>=7.352.0
